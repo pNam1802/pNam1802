@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 348" width="860" height="348" role="img" aria-label="Skill highlights: computer vision, machine learning, generative AI, build and deploy">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:12px;fill:#ff6a1f}
+.t{font-size:15px;font-weight:700;fill:#ff5226} .c{font-size:13px;fill:#ffd08a} .u{font-size:11px;fill:#b98469}
+.q{fill:#2d0f07;stroke:#ff6a1f;stroke-width:1.3;animation:hi 6.28s ease-in-out infinite}
+.k{animation:in .5s ease-out both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes hi{0%,14%,100%{fill:#2d0f07;stroke:#ff6a1f}6%{fill:#a5310c;stroke:#ffd08a}}
+@media (prefers-reduced-motion:reduce){.q,.k{animation:none}}
+</style>
+<rect x="1" y="1" width="858" height="346" rx="10" fill="#140705" stroke="#b3360f" stroke-width="1.5"/>
+<text x="14" y="26">pNam1802@github:~$ skills --highlight</text><path d="M1 38H859" stroke="#5e1a08"/>
+<g class="k" style="animation-delay:0.2s"><rect x="14" y="52" width="410" height="134" rx="8" fill="#1c0a06" stroke="#5e1a08"/><path d="M14 66v106" stroke="#ff5226" stroke-width="3"/><text x="32" y="78" class="t">COMPUTER VISION</text>
+<rect class="q" style="animation-delay:1.50s" x="32" y="90" width="75" height="26" rx="6"/><text x="69.5" y="108" text-anchor="middle" class="c">YOLOv11</text>
+<rect class="q" style="animation-delay:1.72s" x="115" y="90" width="67" height="26" rx="6"/><text x="148.5" y="108" text-anchor="middle" class="c">OpenCV</text>
+<rect class="q" style="animation-delay:1.94s" x="190" y="90" width="106" height="26" rx="6"/><text x="243.0" y="108" text-anchor="middle" class="c">InsightFace</text>
+<rect class="q" style="animation-delay:2.16s" x="304" y="90" width="82" height="26" rx="6"/><text x="345.0" y="108" text-anchor="middle" class="c">DeepSORT</text>
+<rect class="q" style="animation-delay:2.38s" x="32" y="123" width="90" height="26" rx="6"/><text x="77.0" y="141" text-anchor="middle" class="c">PaddleOCR</text>
+<rect class="q" style="animation-delay:2.60s" x="130" y="123" width="90" height="26" rx="6"/><text x="175.0" y="141" text-anchor="middle" class="c">MediaPipe</text>
+<text x="32" y="174" class="u">&gt; used in: traffic, face, tracking, flappy-bird</text></g>
+<g class="k" style="animation-delay:0.4s"><rect x="436" y="52" width="410" height="134" rx="8" fill="#1c0a06" stroke="#5e1a08"/><path d="M436 66v106" stroke="#ff5226" stroke-width="3"/><text x="454" y="78" class="t">MACHINE LEARNING</text>
+<rect class="q" style="animation-delay:2.82s" x="454" y="90" width="75" height="26" rx="6"/><text x="491.5" y="108" text-anchor="middle" class="c">PyTorch</text>
+<rect class="q" style="animation-delay:3.04s" x="537" y="90" width="67" height="26" rx="6"/><text x="570.5" y="108" text-anchor="middle" class="c">ResNet</text>
+<rect class="q" style="animation-delay:3.26s" x="612" y="90" width="114" height="26" rx="6"/><text x="669.0" y="108" text-anchor="middle" class="c">scikit-learn</text>
+<rect class="q" style="animation-delay:3.48s" x="454" y="123" width="43" height="26" rx="6"/><text x="475.5" y="141" text-anchor="middle" class="c">KNN</text>
+<rect class="q" style="animation-delay:3.70s" x="505" y="123" width="153" height="26" rx="6"/><text x="581.5" y="141" text-anchor="middle" class="c">Cosine Similarity</text>
+<rect class="q" style="animation-delay:3.92s" x="666" y="123" width="59" height="26" rx="6"/><text x="695.5" y="141" text-anchor="middle" class="c">NumPy</text>
+<text x="454" y="174" class="u">&gt; used in: flower classification, book recommendation</text></g>
+<g class="k" style="animation-delay:0.6s"><rect x="14" y="198" width="410" height="134" rx="8" fill="#1c0a06" stroke="#5e1a08"/><path d="M14 212v106" stroke="#ff5226" stroke-width="3"/><text x="32" y="224" class="t">GENERATIVE AI</text>
+<rect class="q" style="animation-delay:4.14s" x="32" y="236" width="98" height="26" rx="6"/><text x="81.0" y="254" text-anchor="middle" class="c">LLM Agents</text>
+<rect class="q" style="animation-delay:4.36s" x="138" y="236" width="98" height="26" rx="6"/><text x="187.0" y="254" text-anchor="middle" class="c">Gemini API</text>
+<rect class="q" style="animation-delay:4.58s" x="244" y="236" width="75" height="26" rx="6"/><text x="281.5" y="254" text-anchor="middle" class="c">Whisper</text>
+<rect class="q" style="animation-delay:4.80s" x="32" y="269" width="129" height="26" rx="6"/><text x="96.5" y="287" text-anchor="middle" class="c">Text to Speech</text>
+<rect class="q" style="animation-delay:5.02s" x="169" y="269" width="121" height="26" rx="6"/><text x="229.5" y="287" text-anchor="middle" class="c">Voice Cloning</text>
+<text x="32" y="320" class="u">&gt; used in: video-dubber</text></g>
+<g class="k" style="animation-delay:0.8s"><rect x="436" y="198" width="410" height="134" rx="8" fill="#1c0a06" stroke="#5e1a08"/><path d="M436 212v106" stroke="#ff5226" stroke-width="3"/><text x="454" y="224" class="t">BUILD &amp; DEPLOY</text>
+<rect class="q" style="animation-delay:5.24s" x="454" y="236" width="67" height="26" rx="6"/><text x="487.5" y="254" text-anchor="middle" class="c">Python</text>
+<rect class="q" style="animation-delay:5.46s" x="529" y="236" width="51" height="26" rx="6"/><text x="554.5" y="254" text-anchor="middle" class="c">Java</text>
+<rect class="q" style="animation-delay:5.68s" x="588" y="236" width="98" height="26" rx="6"/><text x="637.0" y="254" text-anchor="middle" class="c">TypeScript</text>
+<rect class="q" style="animation-delay:5.90s" x="694" y="236" width="59" height="26" rx="6"/><text x="723.5" y="254" text-anchor="middle" class="c">Flask</text>
+<rect class="q" style="animation-delay:6.12s" x="454" y="269" width="90" height="26" rx="6"/><text x="499.0" y="287" text-anchor="middle" class="c">Streamlit</text>
+<rect class="q" style="animation-delay:6.34s" x="552" y="269" width="98" height="26" rx="6"/><text x="601.0" y="287" text-anchor="middle" class="c">PostgreSQL</text>
+<rect class="q" style="animation-delay:6.56s" x="658" y="269" width="59" height="26" rx="6"/><text x="687.5" y="287" text-anchor="middle" class="c">Modal</text>
+<text x="454" y="320" class="u">&gt; used in: video-dubber, Forest, ReportJavaWeb</text></g>
+</svg>
