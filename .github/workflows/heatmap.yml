@@ -1,0 +1,23 @@
+name: Update heatmap
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 17 * * *" # 00:17 in Vietnam
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  heatmap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/heatmap.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_USER: ${{ github.repository_owner }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/heatmap.svg
+          git diff --cached --quiet || (git commit -m "Update heatmap" && git push)
